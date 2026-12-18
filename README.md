@@ -10,9 +10,9 @@
     &nbsp;
     <a href="#03--engineering-projects"><img src="https://shields.io" alt="Project Index" /></a>
     &nbsp;
-    <a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn" /></a>
+    <a href="https://linkedin.com/in/shah-jan44"><img src="https://shields.io" alt="LinkedIn" /></a>
     &nbsp;
-    <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://shields.io" alt="Contact" /></a>
+    <a href="shahjahanbalochh44@gmail.com"><img src="https://shields.io" alt="Contact" /></a>
   </p>
 </div>
 
