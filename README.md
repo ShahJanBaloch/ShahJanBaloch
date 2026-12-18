@@ -1,18 +1,21 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="Shah Jan — Full-Stack, Mobile & AI Engineer" width="100%" />
   <br /><br />
+  <p>
+    <img src="https://shields.io" alt="Full-Stack Engineer • Flutter & AI Builder" />
+  </p>
   <h3>Building scalable full-stack platforms, mobile apps, and applied AI systems.</h3>
   <p>
-    I build across the full product lifecycle—from <strong>FastAPI, Django, Node.js, and ASP.NET Core</strong> backends to <strong>Vue.js</strong> web apps, <strong>Flutter</strong> mobile experiences, and practical <strong>LLM / RAG</strong> integrations.
+    I architect across the full product lifecycle—from <strong>FastAPI, Django, Node.js, and ASP.NET Core</strong> backends to <strong>Vue.js</strong> web apps, <strong>Flutter</strong> mobile experiences, and practical <strong>LLM / RAG</strong> integrations.
   </p>
   <p>
     <a href="#02--featured-builds"><img src="https://shields.io" alt="Featured Builds" /></a>
     &nbsp;
     <a href="#03--engineering-projects"><img src="https://shields.io" alt="Project Index" /></a>
     &nbsp;
-    <a href="https://linkedin.com/in/shah-jan44"><img src="https://shields.io" alt="LinkedIn" /></a>
+    <a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn" /></a>
     &nbsp;
-    <a href="shahjahanbalochh44@gmail.com"><img src="https://shields.io" alt="Contact" /></a>
+    <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://shields.io" alt="Contact" /></a>
   </p>
 </div>
 
@@ -26,15 +29,15 @@ My engineering work bridges responsive user interfaces with resilient backend ar
 
 Today, I focus on embedding practical AI capabilities—**RAG pipelines, embeddings/vector search, and agentic workflows**—directly into modern web and mobile products.
 
-```text
-CURRENT FOCUS
-01  Full-stack web architectures (MEVN, FastAPI, Django, ASP.NET Core)
-02  Cross-platform mobile development with Flutter & Dart
-03  Applied AI integration: LLMs, RAG, and semantic search
-04  Production API design, authentication, and scalable data models
+```bash
+\$ cat focus.txt
+[01] Full-stack web architectures (MEVN, FastAPI, Django, ASP.NET Core)
+[02] Cross-platform mobile development with Flutter & Dart
+[03] Applied AI integration: LLMs, RAG, and semantic search
+[04] Production API design, authentication, and scalable data models
 ```
 
-<img src="./assets/mission-banner.svg" alt="The Focus" width="100%" />
+<img src="./assets/mission-banner.svg" alt="Core Directive" width="100%" />
 
 ---
 
@@ -99,7 +102,7 @@ CURRENT FOCUS
 ![Django](https://shields.io)
 ![Node.js](https://shields.io)
 ![Express](https://shields.io)
-![C#](https://shields.io)
+![.NET](https://shields.io)
 ![MongoDB](https://shields.io)
 ![PostgreSQL](https://shields.io)
 
@@ -111,8 +114,6 @@ CURRENT FOCUS
 ![JavaScript](https://shields.io)
 ![Git](https://shields.io)
 ![Docker](https://shields.io)
-
-<sub>Areas of focus include MEVN full-stack architecture, RESTful API design, Flutter mobile apps, RAG pipelines, embeddings/vector search, and agentic workflows.</sub>
 
 ---
 
@@ -135,6 +136,6 @@ I'm open to collaboration on full-stack web platforms, cross-platform Flutter ap
     <a href="https://github.com/ShahJanBaloch">GitHub</a> &nbsp;·&nbsp;
     <a href="mailto:YOUR-EMAIL@gmail.com">Email</a>
   </p>
-  <p><strong>Scalable systems. Intelligent software.</strong></p>
-  <sub>© 2026 Shah Jan — Designed for clarity, engineering, and real-world impact.</sub>
+  <p><strong>Code. Scale. Automate.</strong></p>
+  <sub>© 2026 Shah Jan — Built for clarity, performance, and real-world impact.</sub>
 </div>
