@@ -1,0 +1,17 @@
+<svg width="640" height="44" viewBox="0 0 640 44" fill="none" xmlns="http://w3.org">
+  <!-- Button 1: Featured Builds -->
+  <rect x="20" y="4" width="150" height="36" rx="8" fill="#10B981"/>
+  <text x="95" y="26" text-anchor="middle" fill="#090D16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1">FEATURED BUILDS</text>
+
+  <!-- Button 2: Project Index -->
+  <rect x="184" y="4" width="142" height="36" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="255" y="26" text-anchor="middle" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1">PROJECT INDEX</text>
+
+  <!-- Button 3: LinkedIn -->
+  <rect x="340" y="4" width="126" height="36" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="403" y="26" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1">LINKEDIN ↗</text>
+
+  <!-- Button 4: Contact -->
+  <rect x="480" y="4" width="140" height="36" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="550" y="26" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1">CONTACT ↗</text>
+</svg>
