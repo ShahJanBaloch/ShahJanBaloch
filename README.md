@@ -99,16 +99,35 @@ Today, I focus on embedding practical AI capabilities—**RAG pipelines, embeddi
 
 ---
 
+---
+
 ### 06 / Let's connect
 
-I'm open to collaboration on full-stack web platforms, cross-platform Flutter apps, backend API engineering, and practical AI integrations.
-
-<div align="center">
-  <p>
-    <a href="https://linkedin.com/in/shah-jan44">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ShahJanBaloch">GitHub</a> &nbsp;·&nbsp;
-    <a href="mailto:shahjahanbalochh44@gmail.com">Email</a>
-  </p>
-  <p><strong>Code. Scale. Automate.</strong></p>
-  <sub>© 2026 Shah Jan — Built for clarity, performance, and real-world impact.</sub>
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <br />
+      <p><strong>&gt;_ READY TO COLLABORATE</strong></p>
+      <p>
+        I'm open to building <strong>full-stack web platforms</strong>, <strong>cross-platform Flutter apps</strong>,               <strong>high-performance backend APIs</strong>, and <strong>practical AI integrations</strong>.
+      </p>
+      <p>
+        <a href="https://linkedin.com">
+          <img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40" />
+        </a>
+        &nbsp;&nbsp;
+        <a href="https://github.com">
+          <img src="./assets/btn-github.svg" alt="GitHub" height="40" />
+        </a>
+        &nbsp;&nbsp;
+        <a href="mailto:YOUR-EMAIL@gmail.com">
+          <img src="./assets/btn-email.svg" alt="Email Me" height="40" />
+        </a>
+      </p>
+      <br />
+      <p><code>CODE. SCALE. AUTOMATE.</code></p>
+      <sub>© 2026 Shah Jan • Turbat, Pakistan — Built for clarity, performance, and real-world impact.</sub>
+      <br /><br />
+    </td>
+  </tr>
+</table>
