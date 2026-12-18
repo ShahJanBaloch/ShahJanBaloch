@@ -77,9 +77,9 @@ Today, I focus on embedding practical AI capabilities—**RAG pipelines, embeddi
 
 | Project | Area | What I'm building |
 | :--- | :--- | :--- |
-| [**DTAN-Final-Project**](https://github.com) | Full-Stack Web | Digital platform bridging traditional Balochi artisans with modern e-commerce |
-| [**uotproject**](https://github.com) | Web Engineering | Responsive University of Turbat portal for programs, faculty, and campus updates |
-| [**GuardianX**](https://github.com) | Security & Systems | Applied software engineering and system architecture project |
+| [**DTAN-Final-Project**](https://github.com/ShahJanBaloch/DTAN-Final-Project) | Full-Stack Web | Digital platform bridging traditional Balochi artisans with modern e-commerce |
+| [**uotproject**](https://github.com/ShahJanBaloch/uotproject) | Web Engineering | Responsive University of Turbat portal for programs, faculty, and campus updates |
+| [**GuardianX**](https://github.com/ShahJanBaloch/GuardianX) | Security & Systems | Applied software engineering and system architecture project |
 | **Flutter + FastAPI Apps** | Mobile & AI | Cross-platform mobile clients backed by async Python APIs and AI workflows |
 
 ---
@@ -112,15 +112,15 @@ Today, I focus on embedding practical AI capabilities—**RAG pipelines, embeddi
         I'm open to building <strong>full-stack web platforms</strong>, <strong>cross-platform Flutter apps</strong>,               <strong>high-performance backend APIs</strong>, and <strong>practical AI integrations</strong>.
       </p>
       <p>
-        <a href="https://linkedin.com">
+        <a href="https://linkedin.com/in/shah-jan44">
           <img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40" />
         </a>
         &nbsp;&nbsp;
-        <a href="https://github.com">
+        <a href="https://github.com/ShahJanBaloch">
           <img src="./assets/btn-github.svg" alt="GitHub" height="40" />
         </a>
         &nbsp;&nbsp;
-        <a href="mailto:YOUR-EMAIL@gmail.com">
+        <a href="mailto:shahjahanbalochh44@gmail.com">
           <img src="./assets/btn-email.svg" alt="Email Me" height="40" />
         </a>
       </p>
