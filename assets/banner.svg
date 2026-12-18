@@ -1,55 +1,29 @@
-<svg width="900" height="280" viewBox="0 0 900 280" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="900" height="280" rx="16" fill="#0D1117"/>
-  <rect x="0.5" y="0.5" width="899" height="279" rx="15.5" stroke="#262C36"/>
-
+<svg width="900" height="280" viewBox="0 0 900 280" fill="none" xmlns="http://w3.org/2000/SVG">
   <defs>
-    <radialGradient id="goldGlow" cx="78%" cy="45%" r="45%">
-      <stop offset="0%" stop-color="#E3B341" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="sunsetGrad" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#130F1D"/>
+      <stop offset="55%" stop-color="#1E1326"/>
+      <stop offset="100%" stop-color="#2B1622"/>
+    </linearGradient>
+    <linearGradient id="warmText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
   </defs>
-  <rect width="900" height="280" rx="16" fill="url(#goldGlow)"/>
+  <rect width="900" height="280" rx="16" fill="url(#sunsetGrad)"/>
+  <rect x="0.5" y="0.5" width="899" height="279" rx="15.5" stroke="#3B2638"/>
 
-  <!-- Geometric Node Network -->
-  <g stroke="#E3B341" stroke-opacity="0.35" stroke-width="1">
-    <line x1="620" y1="55" x2="735" y2="92"/>
-    <line x1="735" y1="92" x2="840" y2="50"/>
-    <line x1="735" y1="92" x2="795" y2="175"/>
-    <line x1="620" y1="55" x2="670" y2="165"/>
-    <line x1="670" y1="165" x2="795" y2="175"/>
-    <line x1="670" y1="165" x2="610" y2="225"/>
-    <line x1="795" y1="175" x2="850" y2="222"/>
-    <line x1="620" y1="55" x2="565" y2="115"/>
-    <line x1="565" y1="115" x2="670" y2="165"/>
-  </g>
-  <g fill="#E3B341">
-    <circle cx="620" cy="55" r="3" fill-opacity="0.8"/>
-    <circle cx="735" cy="92" r="4.5" fill-opacity="0.95"/>
-    <circle cx="840" cy="50" r="2.5" fill-opacity="0.6"/>
-    <circle cx="795" cy="175" r="3.5" fill-opacity="0.85"/>
-    <circle cx="670" cy="165" r="3" fill-opacity="0.75"/>
-    <circle cx="610" cy="225" r="2.5" fill-opacity="0.5"/>
-    <circle cx="850" cy="222" r="2.5" fill-opacity="0.6"/>
-    <circle cx="565" cy="115" r="2.5" fill-opacity="0.55"/>
-  </g>
+  <!-- Concentric Rings on Right -->
+  <circle cx="750" cy="140" r="95" stroke="#FB7185" stroke-opacity="0.18" stroke-width="1.5"/>
+  <circle cx="750" cy="140" r="65" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="750" cy="140" r="35" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="750" cy="140" r="6" fill="#F59E0B"/>
 
-  <!-- Top Pill Label -->
-  <circle cx="48" cy="48" r="3.5" fill="#E3B341"/>
-  <text x="60" y="52" fill="#E3B341" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2">SHAHJAN.DEV</text>
-
-  <!-- Main Name -->
-  <text x="44" y="114" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700">Shah Jan</text>
-
-  <!-- Primary Role -->
-  <text x="44" y="148" fill="#E3B341" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Full-Stack Software Engineer / Mobile &amp; AI Builder</text>
-
-  <!-- Sub-specialties -->
-  <text x="44" y="174" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">MEVN &amp; Python APIs • Flutter Mobile • Applied AI Systems</text>
-
-  <!-- Divider & Tagline -->
-  <line x1="44" y1="212" x2="540" y2="212" stroke="#21262D" stroke-width="1"/>
-  <text x="44" y="242" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.5">SCALABLE SYSTEMS. INTELLIGENT SOFTWARE.</text>
-
-  <!-- Bottom Right Corner Tag -->
-  <text x="856" y="254" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5">ARCHITECT / BUILD / SHIP</text>
+  <!-- Left Typography -->
+  <text x="44" y="54" fill="#FB7185" font-family="ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="2">✦ FULL-STACK • MOBILE • AI</text>
+  <text x="44" y="116" fill="#FFF1F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="45" font-weight="700">Shah Jan</text>
+  <text x="44" y="150" fill="url(#warmText)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16.5" font-weight="600">Software Engineer crafting modern web, mobile &amp; AI apps</text>
+  <text x="44" y="178" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">MEVN • FastAPI • Django • ASP.NET Core • Flutter/Dart • LLMs</text>
+  <line x1="44" y1="210" x2="560" y2="210" stroke="#3B2638"/>
+  <text x="44" y="240" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">DESIGNING WITH PURPOSE. ENGINEERING AT SCALE.</text>
 </svg>
