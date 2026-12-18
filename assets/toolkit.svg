@@ -1,0 +1,60 @@
+<svg width="900" height="196" viewBox="0 0 900 196" fill="none" xmlns="http://w3.org">
+  <rect width="900" height="196" rx="12" fill="#090D16"/>
+  <rect x="0.5" y="0.5" width="899" height="195" rx="11.5" stroke="#1E293B"/>
+
+  <!-- Row 1 Label -->
+  <text x="24" y="30" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.5">// BACKEND, APIS &amp; DATABASES</text>
+
+  <!-- Row 1 Pills -->
+  <rect x="24" y="42" width="92" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="70" y="62" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Python</text>
+
+  <rect x="126" y="42" width="96" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="174" y="62" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">FastAPI</text>
+
+  <rect x="232" y="42" width="92" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="278" y="62" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Django</text>
+
+  <rect x="334" y="42" width="96" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="382" y="62" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Node.js</text>
+
+  <rect x="440" y="42" width="96" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="488" y="62" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Express</text>
+
+  <rect x="546" y="42" width="118" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="605" y="62" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">ASP.NET Core</text>
+
+  <rect x="674" y="42" width="96" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="722" y="62" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">MongoDB</text>
+
+  <rect x="780" y="42" width="96" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="828" y="62" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">PostgreSQL</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="94" x2="876" y2="94" stroke="#1E293B"/>
+
+  <!-- Row 2 Label -->
+  <text x="24" y="120" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.5">// FRONTEND, MOBILE &amp; APPLIED AI</text>
+
+  <!-- Row 2 Pills -->
+  <rect x="24" y="132" width="92" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="70" y="152" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Vue.js</text>
+
+  <rect x="126" y="132" width="96" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="174" y="152" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Flutter</text>
+
+  <rect x="232" y="132" width="84" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="274" y="152" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Dart</text>
+
+  <rect x="326" y="132" width="110" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="381" y="152" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">JavaScript</text>
+
+  <rect x="446" y="132" width="134" height="32" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="513" y="152" text-anchor="middle" fill="#10B981" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">LLMs &amp; RAG</text>
+
+  <rect x="590" y="132" width="134" height="32" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="657" y="152" text-anchor="middle" fill="#10B981" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Vector Search</text>
+
+  <rect x="734" y="132" width="142" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="805" y="152" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Git &amp; Docker</text>
+</svg>
