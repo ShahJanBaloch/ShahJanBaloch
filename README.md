@@ -62,7 +62,7 @@ Today, I focus on embedding practical AI capabilities—**RAG pipelines, embeddi
       <p><a href="https://github.com/ShahJanBaloch">View AI repositories →</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/ShahJanBaloch">Cross-Platform Flutter Apps ↗</a></h4>
+      <h4><a href="https://github.com/ShahJanBaloch/baloch-vehicle-service">Cross-Platform Flutter Apps ↗</a></h4>
       <p><strong>Native-speed iOS &amp; Android experiences</strong></p>
       <p>Designing clean mobile interfaces connected to real-time cloud databases and RESTful backends with smooth state management.</p>
       <p><strong>Stack:</strong> Flutter • Dart • REST APIs • PostgreSQL / Supabase</p>
@@ -86,7 +86,7 @@ Today, I focus on embedding practical AI capabilities—**RAG pipelines, embeddi
 
 ### 04 / Technical toolkit
 
-<img src="./assets/toolkit.svg" alt="Technical Toolkit" width="100%" />
+<a href="#"><img src="./assets/toolkit.svg" alt="Technical Toolkit" width="100%" /></a>
 
 ---
 
@@ -94,7 +94,7 @@ Today, I focus on embedding practical AI capabilities—**RAG pipelines, embeddi
 
 <div align="center">
   <p><strong>Consistent progress. Real contributions.</strong></p>
-  <img src="./assets/stats-card.svg" alt="Shah Jan Engineering Metrics" width="100%" />
+  <a href="#"><img src="./assets/stats-card.svg" alt="Shah Jan Engineering Metrics" width="100%" /></a>
 </div>
 
 ---
