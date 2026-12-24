@@ -5,7 +5,7 @@
   <p>
     I architect across the full product lifecycle—from <strong>FastAPI, Django, Node.js, and ASP.NET Core</strong> backends to <strong>Vue.js</strong> web apps, <strong>Flutter</strong> mobile experiences, and practical <strong>LLM / RAG</strong> integrations.
   </p>
-  <a href="#02--featured-builds">
+  <a href="#">
     <img src="./assets/nav-buttons.svg" alt="Featured Builds • Project Index • LinkedIn • Contact" width="640" />
   </a>
 </div>
